@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "librelp",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.12.0-1",
+        "old": "1.12.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "librelp",
+        "old": "librelp"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.12.0",
+        "old": "1.12.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "librelp-1.12.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29",
+      "exists_in_core": true,
+      "new_sha256": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29",
+      "old_lock_sha256": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29"
+    },
+    "spec_file": "librelp.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "librelp",
+  "run_id": "20260427T175349Z"
+}

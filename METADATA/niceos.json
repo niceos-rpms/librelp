@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:librelp:librelp:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autogen",
+      "gnutls-devel"
+    ],
+    "Requires": [
+      "gnutls",
+      "librelp = 1.12.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/librelp@1.12.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6b2e6f26753086654a743b5c3205ace9012ad99b487a6998f12a3f7929fd46c5",
+  "metadata_format": 2,
+  "package_dir": "librelp",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/librelp.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "librelp-1.12.0.tar.gz",
+        "gost12": "28adcfcd687d3c79c6fc1e0ecdf7871f725fd0ccdef560c6b7dd7a1f43dd6f12",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "librelp-1.12.0.tar.gz",
+        "remote_url": "http://download.rsyslog.com/librelp/librelp-1.12.0.tar.gz",
+        "sha256": "e2e53a9812d06f95d0a311bbfafba78704835de6d7f0ea0fd9c0d94e8eae496a",
+        "size": 557142,
+        "token": "http://download.rsyslog.com/librelp/librelp-1.12.0.tar.gz",
+        "wanted": "librelp-1.12.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.12.0-1",
+    "gost12": "d595282cf04b90f459c6578df50868b69b5758c80decbe2b23e3dc7ebfad2cf0",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "librelp",
+    "preprocessed_sha256": "382f17baa4e3ee6b64bff84d7c5bd590ca0a08ecc660954725ba4dcc2c1c072e",
+    "release": "1",
+    "sha256": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29",
+    "summary": "A library for reliable data transmission over network protocols",
+    "url": "http://www.librelp.com",
+    "version": "1.12.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.rsyslog.com",
+      "www.librelp.com"
+    ]
+  }
+}

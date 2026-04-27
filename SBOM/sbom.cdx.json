@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.librelp.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "librelp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "librelp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6b2e6f26753086654a743b5c3205ace9012ad99b487a6998f12a3f7929fd46c5"
+        }
+      ],
+      "purl": "pkg:rpm/librelp@1.12.0-1",
+      "type": "library",
+      "version": "1.12.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2e53a9812d06f95d0a311bbfafba78704835de6d7f0ea0fd9c0d94e8eae496a"
+        }
+      ],
+      "name": "librelp-1.12.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://download.rsyslog.com/librelp/librelp-1.12.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "librelp-1.12.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.librelp.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "librelp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "librelp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6b2e6f26753086654a743b5c3205ace9012ad99b487a6998f12a3f7929fd46c5"
+        }
+      ],
+      "purl": "pkg:rpm/librelp@1.12.0-1",
+      "type": "library",
+      "version": "1.12.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "librelp-1.12.0.tar.gz",
+      "gost12": "28adcfcd687d3c79c6fc1e0ecdf7871f725fd0ccdef560c6b7dd7a1f43dd6f12",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "librelp-1.12.0.tar.gz",
+      "remote_url": "http://download.rsyslog.com/librelp/librelp-1.12.0.tar.gz",
+      "sha256": "e2e53a9812d06f95d0a311bbfafba78704835de6d7f0ea0fd9c0d94e8eae496a",
+      "size": 557142,
+      "token": "http://download.rsyslog.com/librelp/librelp-1.12.0.tar.gz",
+      "wanted": "librelp-1.12.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "librelp",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.12.0-1",
+    "name": "librelp",
+    "release": "1",
+    "version": "1.12.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "librelp.spec",
+    "gost12": "d595282cf04b90f459c6578df50868b69b5758c80decbe2b23e3dc7ebfad2cf0",
+    "preprocessed_sha256": "382f17baa4e3ee6b64bff84d7c5bd590ca0a08ecc660954725ba4dcc2c1c072e",
+    "sha256": "2104d9944239cbceb3d7d4bebfa40a5cd317877145331f929bfc15680bd73f29"
+  }
+}
